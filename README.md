@@ -1,6 +1,6 @@
-<img src="https://raw.githubusercontent.com/nidhii265/images/main/GIT_BANNER_MAIN.png" width="100%">
+<img src="https://github.com/nidhii265/imges/blob/main/Srinidhi_G_git_banner.png" width="100%">
 
-# Hi, I'm Shridhar 👋
+# Hi, I'm Srinidhi 👋
 
 ## Data Analyst | SQL | Python | Power BI | Excel
 
