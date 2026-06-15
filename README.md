@@ -21,7 +21,7 @@ Recent B.Tech graduate and aspiring Data Analyst with hands-on experience in SQL
 
 ### Certifications
 - 🏆 HackerRank SQL (Intermediate)
-🔗 :https://www.linkedin.com/posts/shridharhosagowdru_sql-intermediate-certification-hackerrank-ugcPost-7470743718749302785-f-NQ/
+🔗 :https://www.linkedin.com/posts/
 - Power BI Certification
 - Excel Certification
 
@@ -35,16 +35,16 @@ Recent B.Tech graduate and aspiring Data Analyst with hands-on experience in SQL
 
 #### Portfolio Website
 Live Website:
-https://shridharshiv.github.io/portfolio/
+https://s
 
 ## Connect With Me
 
-📧 Email: shridharhosagowdru2@gmail.com
+📧 Email: gshreenidhi9@gmail.com
 
 💼 LinkedIn:
-https://www.linkedin.com/in/shridharhosagowdru
+https://www.linkedin.com/in/srinidhi-g-dataanalyst/
 
 🌐 Portfolio:
-https://shridharshiv.github.io/portfolio/
+https://
 
-![Visitors](https://komarev.com/ghpvc/?username=shridharshiv&color=blue)
+![Visitors](https://komarev.com/ghpvc/?username=nidhii265&color=blue)
