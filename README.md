@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/shridharshiv/images/main/GIT_BANNER_MAIN.png" width="100%">
+<img src="https://raw.githubusercontent.com/nidhii265/images/main/GIT_BANNER_MAIN.png" width="100%">
 
 # Hi, I'm Shridhar 👋
 
